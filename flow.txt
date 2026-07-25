@@ -1,0 +1,19 @@
+User
+   ↓
+LLM
+   ↓
+Understand Intent
+   ↓
+Django Recommendation API
+   ↓
+User Preferences
+   +
+Vector Database
+   +
+Swiggy MCP Live Data
+   ↓
+Ranked Restaurants
+   ↓
+LLM
+   ↓
+Natural Language Recommendation

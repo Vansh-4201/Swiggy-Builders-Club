@@ -1,0 +1,74 @@
+### Register User
+
+POST http://127.0.0.1:8000/api/users/register/
+Content-Type: application/json
+
+{
+    "username": "vansh",
+    "email": "vansh@gmail.com",
+    "password": "12345678"
+}
+
+### Login
+
+POST http://127.0.0.1:8000/api/token/
+Content-Type: application/json
+
+{
+    "username": "vansh",
+    "password": "12345678"
+}
+
+### Get Profile
+
+GET http://127.0.0.1:8000/api/users/profile/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NTUxMzM5LCJpYXQiOjE3ODQ1NDc3MzksImp0aSI6ImU3YWJjN2JkMzU3OTQwOWFiMjZhZWM4MDVkN2ZiYzM0IiwidXNlcl9pZCI6IjMifQ.hRcsu4xB6jqpn9fTcvYxEyIZFo1FuJwpib5zSsn1bMs
+
+### Update Profile
+
+PUT http://127.0.0.1:8000/api/users/profile/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NTUxMzM5LCJpYXQiOjE3ODQ1NDc3MzksImp0aSI6ImU3YWJjN2JkMzU3OTQwOWFiMjZhZWM4MDVkN2ZiYzM0IiwidXNlcl9pZCI6IjMifQ.hRcsu4xB6jqpn9fTcvYxEyIZFo1FuJwpib5zSsn1bMs
+
+{
+    "favorite_cuisines": [
+        "North Indian",
+        "Chinese"
+    ],
+    "favorite_dishes": [
+        "Butter Chicken",
+        "Paneer Tikka"
+    ],
+    "budget_min": 300,
+    "budget_max": 700,
+    "preferred_mode": "delivery",
+    "vegetarian": false,
+    "spice_level": "hot",
+    "home_city": "Delhi",
+    "preferred_meal": "lunch"
+}
+
+
+
+### Get User Profile
+GET http://127.0.0.1:8000/api/users/profile/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NjY0MDk1LCJpYXQiOjE3ODQ2NjA0OTUsImp0aSI6IjNjYTYyN2RiZjIxMjRmMTVhMjJmMDQ5N2MxZDYxYTlkIiwidXNlcl9pZCI6IjUifQ.3c-0icL8XT98QA16ok5HC-xxNytbTJDl4xqO6TQGgdQ
+
+
+### Update User Profile Preferences
+PUT http://127.0.0.1:8000/api/users/profile/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg0NjY0MDk1LCJpYXQiOjE3ODQ2NjA0OTUsImp0aSI6IjNjYTYyN2RiZjIxMjRmMTVhMjJmMDQ5N2MxZDYxYTlkIiwidXNlcl9pZCI6IjUifQ.3c-0icL8XT98QA16ok5HC-xxNytbTJDl4xqO6TQGgdQ
+Content-Type: application/json
+
+{
+    "preferred_cuisines": [
+        "Indian",
+        "Italian",
+        "Chinese"
+    ],
+    "dietary_preferences": [
+        "Vegetarian"
+    ],
+    "budget_min": 100,
+    "budget_max": 500
+}

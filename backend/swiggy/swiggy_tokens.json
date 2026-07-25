@@ -1,0 +1,36 @@
+{
+    "tokens": {
+        "access_token": "eyJLSUQiOiI3a2w4OW0wbi0yb3BxLTVyNnMtOHQ5MS11MnYzNHd4NTZ5ejAiLCJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvem9uZS1jeCIsInN1YiI6IjE0NDU3NDU0MSIsImV4cCI6MTc4NDc0NzcyNywiaWF0IjoxNzg0MzE1NzI3LCJ1c2VyX3Bvb2wiOiJVU0VSX1BPT0xfSU5WQUxJRCIsInRpZCI6IjJkNWY3MWM5LWM2NmQtNDQ0NS04N2I2LTgzNDdjZjQ5ZTljMyIsInRva2VuIjoiMjYzZTQ2NDQtZDllNi00NzJjLTg2NTYtOGEyNjg0Njk1OTU1MmU1NmFhNDItZTIyOS00NzVjLTgxZmItYWQzYjNmZTVkYTQ1Iiwic2Vzc2lvbl9pZCI6InFTRFgxSXhpVThKRlhvVlJna25ldUEiLCJzaWF0IjoxNzg0MzE1NzI3fQ.bjno67mYqxVvk0zlCMCnGZzjMauXUTMtTyqGv7M8pKAPcx_buEnoK6US4HkH7TNzPUOJnSfmcQm0T2HPWN07kQIJReRDqi8Gjdena7HeUmPrQuTPspoY_J0kgrUM5fwF-9TpgoLKsry4k-LFZbI-0lG9KEUmIP7wY-H8a8tf9cNS1j3K7bmSLLPbK4RisDzNJ-DpFx425X_x5vzyKC6QITS7VrHYMH2f5s5H-XaQwMbHKWczS_5F-4Bfof0n3ob-wetGZAZGA0KH--F9vk_rMgtQzJAiz8mi87-u9QZ80Xh7maWbxxKOUdQuB421t9SjvSS4jxSMJQndCtcmwEw0jA",
+        "token_type": "Bearer",
+        "expires_in": 432000,
+        "scope": null,
+        "refresh_token": null
+    },
+    "client_info": {
+        "redirect_uris": [
+            "http://localhost:8000/api/swiggy/oauth/callback/"
+        ],
+        "token_endpoint_auth_method": "none",
+        "grant_types": [
+            "authorization_code"
+        ],
+        "response_types": [
+            "code"
+        ],
+        "scope": null,
+        "client_name": "Swiggy Recommendation System",
+        "client_uri": null,
+        "logo_uri": null,
+        "contacts": null,
+        "tos_uri": null,
+        "policy_uri": null,
+        "jwks_uri": null,
+        "jwks": null,
+        "software_id": null,
+        "software_version": null,
+        "client_id": "swiggy-mcp",
+        "client_secret": null,
+        "client_id_issued_at": 1784657212,
+        "client_secret_expires_at": null
+    }
+}
